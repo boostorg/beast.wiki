@@ -9,5 +9,7 @@ We would like to know who is using Beast! If you are an individual, or your comp
 ----------
 
 Christian Mazakas
+
 [Foxy](https://github.com/LeonineKing1199/foxy)
+
 Using HTTP and eventually WebSockets
