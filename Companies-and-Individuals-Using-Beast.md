@@ -5,3 +5,5 @@ We would like to know who is using Beast! If you are an individual, or your comp
 * Name / URL of Product that uses Beast (optional)
 * Link to GitHub Repository if open-source (optional)
 * Using HTTP, WebSockets, or Both? (optional)
+
+----------
