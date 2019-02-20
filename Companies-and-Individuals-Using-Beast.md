@@ -1,6 +1,7 @@
-Feel free to add your company or name to this page, and you can be listed in the README.md and documentation! Please include:
+We would like to know who is using Beast! If you are an individual, or your company would like to be listed here, please add an entry which includes:
 
-Company Name
-Hyperlink (optional)
-Name of Product that uses Beast (optional)
-Using HTTP, WebSockets, or Both? (optional)
+* Individual or Company Name
+* Home Page or Company URL (optional)
+* Name / URL of Product that uses Beast (optional)
+* Link to GitHub Repository if open-source (optional)
+* Using HTTP, WebSockets, or Both? (optional)
