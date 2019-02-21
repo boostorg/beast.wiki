@@ -7,11 +7,18 @@ We would like to know who is using Beast! If you are an individual, or your comp
 * Using HTTP, WebSockets, or Both? (optional)
 
 ----------
+
 [Christian Mazakas](https://github.com/LeonineKing1199)<br/>
+
 [Foxy](https://github.com/LeonineKing1199/foxy) uses HTTP<br/>
+
 ----------
+
 [`rippled`](https://github.com/ripple/rippled) uses Beast.HTTP and Beast.WebSocket<br />
+
 ----------
+
 [Nik Bougalis](https://nik.bougalis.net) uses Beast.HTTP and Beast.WebSocket<br />
+
 ----------
 
