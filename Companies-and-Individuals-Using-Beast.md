@@ -26,3 +26,5 @@ We would like to know who is using Beast! If you are an individual, or your comp
 https://github.com/openbmc/bmcweb
 
 ----------
+
+[Radio Mast](https://www.radiomast.io) uses Beast.HTTP for a streaming audio server for internet radio.<br />
