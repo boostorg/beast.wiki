@@ -22,3 +22,7 @@ We would like to know who is using Beast! If you are an individual, or your comp
 
 ----------
 
+[OpenBMC]( https://www.openbmc.org/) uses Beast HTTP(s) and Websocket<br />
+https://github.com/openbmc/bmcweb
+
+----------
