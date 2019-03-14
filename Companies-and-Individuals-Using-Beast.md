@@ -32,3 +32,7 @@ https://github.com/openbmc/bmcweb
 ----------
 
 [`nxxm/gh` : Github C++ API Client](https://github.com/nxxm/gh) provides an High level C++ Github Api based on [xxhr: intuitive c++ http client library](https://nxxm.github.io/xxhr/) which uses Boost.Beast to provide a portable high-level http API.
+
+----------
+
+[octobanana](https://octobanana.com) is powered by [Belle](https://github.com/octobanana/belle) which uses Beast.HTTP and Beast.WebSocket
