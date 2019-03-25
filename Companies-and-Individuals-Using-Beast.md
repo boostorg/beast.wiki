@@ -36,3 +36,7 @@ https://github.com/openbmc/bmcweb
 ----------
 
 [octobanana](https://octobanana.com) is powered by [Belle](https://github.com/octobanana/belle) which uses Beast.HTTP and Beast.WebSocket
+
+----------
+
+[F2I-CONSULTING](https://f2i-consulting.com/) uses Beast.WebSocket to support [Energistics Transfer Protocol](https://www.energistics.org/portfolio/energistics-transfer-protocol/) (aka ETP) in [Fesapi](https://github.com/F2I-Consulting/fesapi)
