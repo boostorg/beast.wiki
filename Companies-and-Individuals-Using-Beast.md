@@ -40,3 +40,7 @@ https://github.com/openbmc/bmcweb
 ----------
 
 [F2I-CONSULTING](https://f2i-consulting.com/) uses Beast.WebSocket to support [Energistics Transfer Protocol](https://www.energistics.org/portfolio/energistics-transfer-protocol/) (aka ETP) in [Fesapi](https://github.com/F2I-Consulting/fesapi)
+
+----------
+
+[PhraseFinder](https://phrasefinder.io/), a search engine for the [Google Books Ngram Dataset](https://storage.googleapis.com/books/ngrams/books/datasetsv2.html), uses Boost.Beast HTTP for its web API.
