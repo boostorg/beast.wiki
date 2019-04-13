@@ -43,4 +43,4 @@ https://github.com/openbmc/bmcweb
 
 ----------
 
-[PhraseFinder](https://phrasefinder.io/), a search engine for the [Google Books Ngram Dataset](https://storage.googleapis.com/books/ngrams/books/datasetsv2.html), uses Boost.Beast HTTP for its web API.
+[PhraseFinder](https://phrasefinder.io/), a search engine for the [Google Books Ngram Dataset](https://storage.googleapis.com/books/ngrams/books/datasetsv2.html) (version 2), uses Boost.Beast HTTP for its web API.
