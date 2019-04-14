@@ -51,4 +51,4 @@ https://github.com/openbmc/bmcweb
 
 ----------
 
-[Jackarain](https://github.com/Jackarain) uses Beast.WebSocket for a RPC communication. [tinyrpc](https://github.com/Jackarain/tinyrpc).
+[Jackarain](https://github.com/Jackarain) uses Beast.WebSocket for a RPC communication [tinyrpc](https://github.com/Jackarain/tinyrpc).
