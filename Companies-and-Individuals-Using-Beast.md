@@ -48,3 +48,7 @@ https://github.com/openbmc/bmcweb
 ----------
 
 [Alexander Yakimov](https://ar.julivi.com/) uses Beast.HTTP for a server of augmented reality [JuliviAR](https://ar.julivi.com/).
+
+----------
+
+[Jackarain](https://github.com/Jackarain) uses Beast.WebSocket for a RPC communication. [tinyrpc](https://github.com/Jackarain/tinyrpc).
