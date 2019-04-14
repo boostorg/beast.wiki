@@ -47,4 +47,4 @@ https://github.com/openbmc/bmcweb
 
 ----------
 
-[Alexander Yakimov](https://ar.julivi.com/) uses Beast.HTTP for a server of augmented reality JuliviAR.
+[Alexander Yakimov](https://ar.julivi.com/) uses Beast.HTTP for a server of augmented reality [JuliviAR](https://ar.julivi.com/).
