@@ -8,6 +8,16 @@ We would like to know who is using Beast! If you are an individual, or your comp
 
 ----------
 
+[Liquid.com](https://www.liquid.com/) Liquid Tap has been designed to address the last-mile data needs of new product development. 
+
+With extensive use of Beast.HTTP, Beast.WebSocket, Tap serves as a scalable real-time data distribution engine for market data and quotes. 
+
+My heartfelt thanks to Vinnie and Damien for their patient support during our familiarisation with Beast and their careful re-explanation of the requirements of asynchronous completion handlers.
+
+[Richard Hodges](https://github.com/madmongo1) <br/>
+
+----------
+
 [Christian Mazakas](https://github.com/LeonineKing1199)<br/>
 
 [Foxy](https://github.com/LeonineKing1199/foxy) uses HTTP<br/>
