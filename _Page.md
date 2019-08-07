@@ -1,2 +1,0 @@
-CorneliaConsulting.com and John Reynolds are using beast to connect to cryptocurrency exchanges and rewriting python code to C++ using boost and beast. Below is an example connecting to bitstamp.net using beast websockets.  [original beast websocket client async ssl example ](https://github.com/boostorg/beast/blob/develop/example/websocket/client/async-ssl/) and [modified to connect to ws.bitstamp.net](https://github.com/jrrpanix/cexchange/tree/master/src/)
-
