@@ -74,3 +74,11 @@ https://github.com/openbmc/bmcweb
 ----------
 
 [Cornelia Consulting](https://www.corneliaconsulting.com) and John Reynolds using beast websockets to connect to cryptocurrency exchanges [Websocket Example Connecting To bitstamp](https://github.com/jrrpanix/cexchange/tree/master/src/bitstamp.cpp).  
+
+----------
+
+[Shyft open source](https://gitlab.com/shyft-os) is using boost::beast for high performance time-series web-api to the distributed time-series service engine. [Statkraft](https://www.statkraft.com) is using and actively contributing to this open-source project, including the boost beast library. A great thank to Vinnie for providing this library to us.
+
+
+
+
