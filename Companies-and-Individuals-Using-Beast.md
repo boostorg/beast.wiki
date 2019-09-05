@@ -84,3 +84,6 @@ https://github.com/openbmc/bmcweb
 [terrywh](https://github.com/terrywh) is using boost::beast for a php framework [flame](https://github.com/terrywh/php-flame) (coroutine based async network(http)/web framework)
 
 
+-----------
+[Robo-FTP Enterprise Managed File Transfer](https://www.robo-ftp.com)
+Uses beast for it's HTTP client and server.
