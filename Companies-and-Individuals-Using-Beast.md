@@ -86,4 +86,4 @@ https://github.com/openbmc/bmcweb
 
 -----------
 [Robo-FTP](https://www.robo-ftp.com)
-Uses beast for it's HTTP client and server enterprise managed file transfer software.
+uses beast for it's HTTP client and server enterprise managed file transfer software.
