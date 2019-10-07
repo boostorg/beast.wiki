@@ -98,3 +98,6 @@ Beast has significantly simplified issuing calls to JSON REST APIs. Big thanks f
 ----------
 
 [`KARL STORZ`](https://www.karlstorz.com) loves using Boost.Asio & Boost.Beast to build its medical devices! You guys are awesome!
+
+----------
+[Edward Boggis-Rolfe](https://github.com/edwardbr) [Beast Machine](https://github.com/edwardbr/beast_machine) A very simple to use, unit test friendly, beastly state machine toolkit.  Implement your state machine almost line by line from your state transition diagrams, unit test running both sides deterministically, deploy.  Please give feedback.
