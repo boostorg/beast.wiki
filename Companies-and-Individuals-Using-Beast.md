@@ -101,3 +101,7 @@ Beast has significantly simplified issuing calls to JSON REST APIs. Big thanks f
 
 ----------
 [Edward Boggis-Rolfe](https://github.com/edwardbr) [Beast Machine](https://github.com/edwardbr/beast_machine) A very simple to use, unit test friendly, beastly state machine toolkit.  Implement your state machine almost line by line from your state transition diagrams, unit test running both sides deterministically, deploy.  Please give feedback.
+
+----------
+
+[The HeavyEyelid team](https://github.com/HeavyEyelid) use Beast for [virthttp](https://github.com/HeavyEyelid/virthttp), an HTTP libvirt API wrapper, for its HTTP1 functionalities, and soon enough for a special WebSockets interface. Feedback is always appreciated
