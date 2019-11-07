@@ -108,5 +108,6 @@ Beast has significantly simplified issuing calls to JSON REST APIs. Big thanks f
 
 ----------
 
-[AIEngine](https://bitbucket.org/camp0/aiengine) loves using Boost.Asio and Boost.Beast.
+[AIEngine](https://bitbucket.org/camp0/aiengine) loves using Boost.Asio for packet handling and Boost.Beast 
+ for retrieve and configure the system and keep things simple.
 
