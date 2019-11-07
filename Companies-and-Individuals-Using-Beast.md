@@ -105,3 +105,8 @@ Beast has significantly simplified issuing calls to JSON REST APIs. Big thanks f
 ----------
 
 [The HeavyEyelid team](https://github.com/HeavyEyelid) use Beast for [virthttp](https://github.com/HeavyEyelid/virthttp), an HTTP libvirt API wrapper, for its HTTP1 functionalities, and soon enough for a special WebSockets interface. Feedback is always appreciated
+
+----------
+
+[AIEngine](https://bitbucket.org/camp0/aiengine) loves using Boost.Asio and Boost.Beast.
+
