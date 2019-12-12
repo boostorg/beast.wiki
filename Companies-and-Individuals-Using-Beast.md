@@ -114,3 +114,7 @@ Beast has significantly simplified issuing calls to JSON REST APIs. Big thanks f
 ----------
 
 [tash](https://gitlab.com/neel.basu/tash) An C++ library for arangodb uses Beast.HTTP to communicate with arangodb server.<br />
+
+----------
+
+[Monocle Security](https://www.monoclesecurity.com) uses Boost Beast for HTTP and WebSockets
