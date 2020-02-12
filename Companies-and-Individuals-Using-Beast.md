@@ -120,4 +120,9 @@ Beast has significantly simplified issuing calls to JSON REST APIs. Big thanks f
 [Monocle Security](https://www.monoclesecurity.com) uses Boost Beast for HTTP and WebSockets
 
 ----------
+
 [Tooploox](https://tooploox.com/ai) we have implemented WebRTC library (gstreamer based) which we use in Computer Vision projects to stream RGB and depth camera frames to the web browser running UI frontend. We use Boost Beast WebSockets in our custom implementation of the WebRTC signalling server.
+
+----------
+
+[VideoGrace](https://videograce.com) uses Boost Beast for HTTP and WebSockets on client and server
