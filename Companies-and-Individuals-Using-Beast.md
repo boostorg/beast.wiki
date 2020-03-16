@@ -126,3 +126,10 @@ Beast has significantly simplified issuing calls to JSON REST APIs. Big thanks f
 ----------
 
 [VideoGrace](https://videograce.com) uses Boost Beast for HTTP and WebSockets on client and server
+
+----------
+
+Individual: yanrenke
+Company: [renderbus](https://www.renderbus.com/) / [foxrenderfarm](https://www.foxrenderfarm.com/)
+Repository: [BoostWeb](https://github.com/yanrk/boost_web) is a simple library while reference beast sample code, it use beast for http(s)-server and websocket(s)-server(client)
+
