@@ -139,5 +139,5 @@ Repository: [BoostWeb](https://github.com/yanrk/boost_web) is a simple library w
 
 ----------
 
-[GroundControl Launchpad](https://groundctl.com) uses Beast for its implementation of client-side websockets. We've extended it to use libcurl as a backend to support complex network environments such as proxy-firewalls and custom SSL roots.
+[GroundControl Launchpad](https://groundctl.com) ([GitHub](https://github.com/GroundControl-Solutions)) uses Beast for its implementation of client-side websockets. We've extended it to use libcurl as a backend to support complex network environments such as proxy-firewalls and custom SSL roots.
 
