@@ -141,3 +141,6 @@ Repository: [BoostWeb](https://github.com/yanrk/boost_web) is a simple library w
 
 [GroundControl Launchpad](https://groundctl.com) ([GitHub](https://github.com/GroundControl-Solutions)) uses Beast for its implementation of client-side websockets. We've extended it to use libcurl as a backend to support complex network environments such as proxy-firewalls and custom SSL roots.
 
+----------
+
+[WirePulse](https://wirepulse.io) uses Beast for websocket services as well as http client for inter-service communications.  We also use other ASIO derived products such as cpp_mqtt, nghttp for our IoT platform.
