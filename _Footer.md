@@ -1,1 +1,0 @@
-[Sunstone RTLS](https://sunstone-rtls.com) uses Boost.Beast for handling server-side HTTP and WebSocket requests through its [REST API](https://sunstone-rtls.com/api).
