@@ -144,3 +144,7 @@ Repository: [BoostWeb](https://github.com/yanrk/boost_web) is a simple library w
 ----------
 
 [WirePulse](https://wirepulse.io) uses Beast for websocket services as well as http client for inter-service communications.  We also use other ASIO derived products such as cpp_mqtt, nghttp for our IoT platform.  We also use [s3-proxy](https://github.com/sptrakesh/s3-proxy) written by one of our founders to serve all our front-end content.
+
+----------
+
+[Sunstone RTLS](https://sunstone-rtls.com) uses Boost.Beast for handling server-side HTTP and WebSocket requests through its [REST API](https://sunstone-rtls.com/api).
