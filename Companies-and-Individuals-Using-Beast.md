@@ -151,6 +151,6 @@ Repository: [BoostWeb](https://github.com/yanrk/boost_web) is a simple library w
 
 ----------
 
-[Vitrix Software] (https://www.vitrix.cz/)
+[Vitrix Software](https://www.vitrix.cz/)
 We've created a library that simplifies HTTP server creation with websockets, authentication, authorization and serialization. [Repository link](https://bitbucket.org/palmapp/vitrix.libs/src/master/spiderlib/src/)
 
