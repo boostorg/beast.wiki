@@ -165,4 +165,4 @@ I created a web app that has a C++ backend using Boost.Beast.  It uses HTTPS asy
 
 Source code can be found on GitHub [here](https://github.com/DragonOsman/currency_converer).
 
-Currently it uses C++17 on the backend and vanilla ES6 on the front-end JavaScript code.  I might try to change the front-end to use React later as an exercise.
+Currently it uses C++17 on the backend and vanilla ES6 on the front-end JavaScript code.
