@@ -8,6 +8,12 @@ We would like to know who is using Beast! If you are an individual, or your comp
 
 ----------
 
+[xelonic capital GmbH](https://xelonic.com/) offers financial data analysis, that is accessible for anyone.
+
+Beast.HTTP and Beast.WebSocket are crucial to the data acquisition pipeline.
+
+----------
+
 [Liquid.com](https://www.liquid.com/) Liquid Tap has been designed to address the last-mile data needs of new product development. 
 
 With extensive use of Beast.HTTP and Beast.WebSocket, Tap serves as a scalable real-time data distribution engine for market data and quotes. 
