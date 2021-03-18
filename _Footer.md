@@ -1,1 +1,0 @@
-[algot.io](https://algot.io) uses Boost Beast websockets to send and receive data for high-frequency crypto trading and data visualisation.
