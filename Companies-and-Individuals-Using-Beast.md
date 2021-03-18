@@ -176,3 +176,7 @@ Currently it uses C++17 on the backend and vanilla ES6 on the front-end JavaScri
 ----------
 
 [Remaken](https://github.com/b-com-software-basis/remaken) uses Beast.HTTP and ASIO for http download of c++ binaries dependencies.<br />
+
+----------
+
+[algot.io](https://algot.io) uses Beast to send and receive financial data for high frequency crypto-trading and real-time data visualization.
