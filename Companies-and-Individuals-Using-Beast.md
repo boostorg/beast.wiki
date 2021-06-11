@@ -180,3 +180,7 @@ Currently it uses C++17 on the backend and vanilla ES6 on the front-end JavaScri
 ----------
 
 [algot.io](https://algot.io) uses Beast to send and receive financial data for high frequency crypto-trading and real-time data visualization.
+
+----------
+
+[autoroute](https://github.com/bsergean/autoroute) is a Websocket simple throughput benchmark, which uses Beast alongside other Websocket libraries and multiple languages (C , C++, Python, Javascript, Rust, Go...).
