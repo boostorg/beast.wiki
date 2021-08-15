@@ -186,3 +186,7 @@ Currently it uses C++17 on the backend and vanilla ES6 on the front-end JavaScri
 [autoroute](https://github.com/bsergean/autoroute) is a Websocket simple throughput benchmark, which uses Beast alongside other Websocket libraries and multiple languages (C , C++, Python, Javascript, Rust, Go...).
 
 [Nokia](http://nokia.com) uses beast as a http file server to upgrade its legacy network elements.
+
+----------
+
+[Kingsoft Cloud](https://en.ksyun.com/) uses Beast.WebSocket and ASIO on [Regame/Liuguang/鎏光](https://github.com/ksyun-kenc/liuguang) project, which is a Cloud Gaming Engine.
