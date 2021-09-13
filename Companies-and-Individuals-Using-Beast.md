@@ -8,6 +8,10 @@ We would like to know who is using Beast! If you are an individual, or your comp
 
 ----------
 
+[mireo](https://www.mireo.hr/) uses Beast.HTTP in projects [compact maps](https://www.mireo.hr/compact-maps) and [spacetime](https://www.mireo.hr/spacetime)
+
+----------
+
 [xelonic capital GmbH](https://xelonic.com/) offers financial data analysis, that is accessible for anyone.
 
 Beast.HTTP and Beast.WebSocket are crucial to the data acquisition pipeline.
