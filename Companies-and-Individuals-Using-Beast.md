@@ -194,3 +194,11 @@ Currently it uses C++17 on the backend and vanilla ES6 on the front-end JavaScri
 ----------
 
 [Kingsoft Cloud](https://en.ksyun.com/) uses Beast.WebSocket and ASIO on [Regame/Liuguang/鎏光](https://github.com/ksyun-kenc/liuguang) project, which is a Cloud Gaming Engine.
+
+-----------
+
+[MTConnect Institute](https://mtconnect.org) is using Beast to implement their next-generation open-source Agent for their ReST API, resources, and MQTT support.
+
+The MTConnect Agent is the reference implementation of the MTConnect Standard providing a platform for semantic data transformation from native industrial device protocols to the canonical structure, terms, and telemetry required by the standard. Moving to Beast has enabled TLS certificates for security and authentication with reduced thread overhead for all communications using asio.
+
+
