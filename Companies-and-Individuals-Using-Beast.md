@@ -8,6 +8,10 @@ We would like to know who is using Beast! If you are an individual, or your comp
 
 ----------
 
+Nicolai Egjar Engesland (University of Oslo / National University of Ireland, Galway) (https://github.com/nicolai1505) uses Beast (HTTP) on server.
+
+----------
+
 [mireo](https://www.mireo.hr/) uses Beast.HTTP in projects [compact maps](https://www.mireo.hr/compact-maps) and [spacetime](https://www.mireo.hr/spacetime)
 
 ----------
