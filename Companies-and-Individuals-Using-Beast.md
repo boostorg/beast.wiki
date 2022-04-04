@@ -8,7 +8,7 @@ We would like to know who is using Beast! If you are an individual, or your comp
 
 ----------
 
-Nicolai Egjar Engesland (University of Oslo / National University of Ireland, Galway) (https://github.com/nicolai1505) uses Beast (HTTP) on server.
+Nicolai Egjar Engesland (University of Oslo / National University of Ireland, Galway) (https://github.com/nicolai1505) uses Beast (HTTP) on server and for back-end development.
 
 ----------
 
