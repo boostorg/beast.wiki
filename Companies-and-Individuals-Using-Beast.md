@@ -8,6 +8,10 @@ We would like to know who is using Beast! If you are an individual, or your comp
 
 ----------
 
+[Malloy](https://github.com/Tectu/malloy) by [Joel Bodenmann](https://blog.insane.engineer) is a high-level wrapper around Beast which provides easy-to-use, embeddable HTTP(s) and WS(S) client and server components.
+
+----------
+
 Nicolai Egjar Engesland (University of Oslo / National University of Ireland, Galway) (https://github.com/nicolai1505) uses Beast (HTTP) on server and for back-end development.
 
 ----------
