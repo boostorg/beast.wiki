@@ -214,3 +214,7 @@ The MTConnect Agent is the reference implementation of the MTConnect Standard pr
 [Beauty](https://github.com/dfleury2/beauty) uses Beast to implement a HTTP/Websocket server with routing, and variable rules.
 Its goal is to provide a simple and easy experience while using HTTP and/or WebSocket in C++.
 Http Client is also provided.
+
+----------
+
+[GameOn](https://game-on-technologies.com/) is using BEAST for real-time streaming of video and tracking information between internal services and to clients.
