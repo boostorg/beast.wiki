@@ -1,1 +1,0 @@
-[GreekBot](https://github.com/guard3/GreekBot) by [guard3](https://github.com/guard3) is a **Discord bot client** for the [Learning Greek](https://discord.gg/xCHGmKgyFn) server, written from scratch as a hobby. It uses Beast (HTTP and WebSocket)
