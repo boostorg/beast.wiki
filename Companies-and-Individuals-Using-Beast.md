@@ -218,3 +218,7 @@ Http Client is also provided.
 ----------
 
 [GameOn](https://game-on-technologies.com/) is using BEAST for real-time streaming of video and tracking information between internal services and to clients.
+
+----------
+
+[GreekBot](https://github.com/guard3/GreekBot) by [guard3](https://github.com/guard3) is a **Discord bot client** for the [Learning Greek](https://discord.gg/xCHGmKgyFn) server, written from scratch as a hobby. It uses Beast (HTTP and WebSocket)
