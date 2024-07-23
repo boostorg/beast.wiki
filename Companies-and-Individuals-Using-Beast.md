@@ -56,7 +56,6 @@ https://github.com/openbmc/bmcweb
 ----------
 
 [Radio Mast](https://www.radiomast.io) uses Beast.HTTP for a streaming audio server for internet radio.<br />
-Jackarain
 
 ----------
 
@@ -80,7 +79,7 @@ Jackarain
 
 ----------
 
-[Jackarain](https://github.com/Jackarain) uses Beast.WebSocket for a RPC communication [tinyrpc](https://github.com/Jackarain/tinyrpc).
+[proxy](https://github.com/Jackarain/proxy) uses Beast.HTTP as an HTTP proxy server. <br />
 
 ----------
 
